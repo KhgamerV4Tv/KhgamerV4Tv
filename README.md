@@ -1,73 +1,47 @@
 # Hi, I'm Kevin Hartono 👋
 
-**Backend & AI Application Developer** based in Surabaya, Indonesia.
+**Backend & Applied AI Systems Engineer** based in Surabaya, Indonesia.
 
-I am an Informatics graduate from Petra Christian University with hands-on experience building backend services and applied generative AI applications. I enjoy turning APIs, data models, and AI workflows into practical products.
+I am an Informatics graduate (AI concentration) from Petra Christian University with six months of Go/Echo/MySQL backend internship experience and hands-on engineering building **evaluated LLM workflows, local hybrid MCP retrieval, sub-300ms real-time speech translation, inference roofline benchmarks, and AI model supply-chain security tools**.
 
+[![Portfolio & Benchmarks](https://img.shields.io/badge/Interactive_Portfolio-khgamerv4tv.github.io-0EA5E9?logo=githubpages&logoColor=white)](https://khgamerv4tv.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kevin_Hartono-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-hartono-a37b61311/)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-UMKM_Ad_Generator-FF4B4B?logo=streamlit&logoColor=white)](https://crtjlpzelkunuukw4ntet8.streamlit.app/)
-[![Email](https://img.shields.io/badge/Email-kevinhartono4%40yahoo.co.id-6001D2?logo=yahoo&logoColor=white)](mailto:kevinhartono4@yahoo.co.id)
+[![Live Thesis Demo](https://img.shields.io/badge/Live_Demo-UMKM_Ad_Generator-FF4B4B?logo=streamlit&logoColor=white)](https://crtjlpzelkunuukw4ntet8.streamlit.app/)
 
 ## About me
 
-- 🎓 Bachelor of Informatics, Petra Christian University
-- 💼 Former Backend Developer Intern at PT Cross Network Indonesia
-- 🔧 Built REST APIs with Go, Echo, and MySQL for a Public Safety Center platform
-- 🤖 Developed a generative AI advertising platform for Indonesian MSMEs (UMKM)
-- 🌏 Open to junior backend, AI application, Python, and software engineering roles in Surabaya, hybrid, or remote across Indonesia
+- 🎓 Bachelor of Informatics (Artificial Intelligence concentration), Petra Christian University (2026)
+- 💼 Former Backend Developer Intern at PT Cross Network Indonesia (`Jul 2025 – Dec 2025`) — built Go, Echo, and MySQL REST APIs for a Public Safety Center platform
+- 🤖 Shipped an end-to-end generative AI advertising platform for Indonesian UMKM (84% UAT across 10 respondents)
+- ⚙️ Build reproducible, guardrail-backed local AI & systems tools with automated test suites and hardware benchmarks
+- 🌏 Open to Backend, Applied AI, LLM Systems, and AI Infrastructure roles (Surabaya, hybrid, or remote)
 
-## Featured projects
+## Featured Repositories
 
-### [AI-Powered UMKM Ad Generator](https://github.com/KhgamerV4Tv/skripsi-generator-iklan)
+| Project | Stack | Verified Benchmarks & Highlights |
+| :--- | :--- | :--- |
+| [**`local-hybrid-rag-mcp`**](https://github.com/KhgamerV4Tv/local-hybrid-rag-mcp) | Python, MCP (`stdio` / Streamable HTTP), SQLite FTS5, Embedded Qdrant, `Qwen3-Embedding`, `Jina Reranker` | **10/10 (100%) Hit@5**, MRR `0.825 → 0.933`, **5/5 ID→EN cross-lingual Top-1**, **0 MB GPU VRAM**, strict path-containment & secret-exclusion guardrails |
+| [**`wasapi-live-translator`**](https://github.com/KhgamerV4Tv/wasapi-live-translator) | Python, Windows WASAPI, Silero VAD v6, `SenseVoice-Small`, `Faster-Whisper`, `llama-server` CUDA GGUF (`Hy-MT2`), PyQt5 | **192.9 ms (5.09× speedup)** on `1.8B` & **302.5 ms (3.24×)** on `7B` vs `981.6 ms` baseline on RTX 5070 Ti; `0` pure-BGM hallucinations; 3-layer hot-reload glossary |
+| [**`model-audit`**](https://github.com/KhgamerV4Tv/model-audit) | Zero-Dependency Python Stdlib (`struct`, `pickletools`, `zipfile`, `urllib`) | Passive supply-chain scanner for GGUF `v1–v3`, `BASALTMF v2–v3`, Safetensors, Pickle opcodes, `CVE-2024-34359` SSTI, poisoned `chat_template` droppers & HF HTTP `Range` pre-scans (**43 GiB in <1s**) |
+| [**`llm-roofline-bench`**](https://github.com/KhgamerV4Tv/llm-roofline-bench) | Zero-Dependency Python Stdlib (`nvidia-smi`, `llama-server` HTTP) | GPU memory-bandwidth roofline calculator + `A1 → B → A2` single-lever harness detecting WDDM VRAM spill cliffs (`147 → 31 tok/s`) & Flash Attention KV regressions |
+| [**`manga-batch-orchestrator`**](https://github.com/KhgamerV4Tv/manga-batch-orchestrator) | Python Stdlib, CBZ/`ComicInfo.xml`, Binary Image Header QA | Local-first resumable batch planner, fail-closed paid-API gate (`--approve-paid`), dimension-parity structural QA, and CBZ packager |
+| [**`skripsi-generator-iklan`**](https://github.com/KhgamerV4Tv/skripsi-generator-iklan) | Python, Streamlit, Gemini 2.5 Pro, GPT Image 2, Firestore, Pillow | Undergraduate thesis ([Live Demo](https://crtjlpzelkunuukw4ntet8.streamlit.app/)): UMKM ad copy/visual platform with editable revision loops & LLM-as-a-Judge checks (**84% UAT**) |
 
-End-to-end Streamlit application that generates platform-specific advertising copy and promotional visuals from structured UMKM inputs.
+## Technical Stack
 
-- Gemini-powered structured copywriting and revision
-- GPT Image-powered promotional visuals
-- Multi-ratio rendering and dynamic branding with Pillow
-- Firestore usage logging and optional visual-similarity review
-- **Overall UAT result: 84% from 10 UMKM respondents**
-
-[Live demo](https://crtjlpzelkunuukw4ntet8.streamlit.app/) · [Source code](https://github.com/KhgamerV4Tv/skripsi-generator-iklan)
-
-### [RAG Multi-Agent Customer Chatbot](https://github.com/KhgamerV4Tv/RAG-Multiagent-Customer-Chatbot-for-Option-)
-
-Python-based multi-agent chatbot designed to answer customer questions from a business knowledge base using retrieval-augmented generation.
-
-## Technical stack
-
-**Backend**  
+**Backend & Data**  
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-005571)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-
-**AI and data**  
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_Images_API-412991?logo=openai&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite_FTS5-003B57?logo=sqlite&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C)
 ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?logo=firebase&logoColor=black)
+
+**Applied AI, Inference & Tooling**  
+![MCP](https://img.shields.io/badge/MCP-111827)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA_GGUF-76B900?logo=nvidia&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-
-## Experience
-
-**Backend Developer Intern — PT Cross Network Indonesia**  
-*July 2025 – December 2025*
-
-- Developed and tested backend services for a Public Safety Center web and mobile platform.
-- Worked on relational data models, CRUD services, validation, middleware, activity logs, reporting data, API testing, and frontend integration.
-
-## Let's connect
-
-- [LinkedIn](https://www.linkedin.com/in/kevin-hartono-a37b61311/)
-- [Live thesis demo](https://crtjlpzelkunuukw4ntet8.streamlit.app/)
-- [Email](mailto:kevinhartono4@yahoo.co.id)
